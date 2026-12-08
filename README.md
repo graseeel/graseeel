@@ -31,36 +31,15 @@ Software developer focused on **Rust** and **TypeScript**. I love games. :)
 
 All projects below are **in progress**. Private repositories are listed without links.
 
-**Verboo ecosystem**
-
-- **[verboo_app](https://github.com/graseeel/verboo_app)** — 🚧 In progress
-  Desktop client for the Verboo Code CLI, built with Tauri v2 (Rust + system WebView) for macOS, Windows and Linux.
-- **[code](https://github.com/graseeel/code)** — 🚧 In progress
-  Fork of the Verboo Code coding-agent CLI, the open-source agent for the Verboo platform.
-- **verboo_iOS** — 🚧 In progress
-  iOS client for the Verboo ecosystem, in its early stages.
-
-**Axis suite** — agent orchestration
-
-- **axis** — 🚧 In progress
-  Local-first control surface for orchestrating multiple coding agents (Claude, Verboo, OpenCode and others) with per-task isolation, real-time session visibility and human-in-the-loop control, for Windows and macOS.
-- **axis-web** — 🚧 In progress
-  Static landing page and account area for Axis, with Supabase auth, licensing and device activation.
-- **axis-mobile-iOS** — 🚧 In progress
-  iOS companion app for Axis.
-
 **Other projects**
 
-- **project-kore** — 🚧 In progress
-  Local-first cockpit for coordinating AI agents in a visual 2D world inspired by virtual offices — native macOS app in Swift 6/SwiftUI with SpriteKit.
 - **quest-log** — 🚧 In progress
   Mobile companion for game backlogs: native iOS (SwiftUI) and Android (Expo/React Native) with a Supabase backend, Steam integration, XP, quests and gamer profile.
+  
 - **CareView** — 🚧 In progress
   Continuous listening platform for healthcare.
 - **cli-qg** — 🚧 In progress
   CLI written in Go that automates Quebra-Galho setup across installed coding-agent harnesses.
-- **[skills](https://github.com/graseeel/skills)** — 🚧 In progress
-  Portable agent skills for coding-agent harnesses, installable with a single `npx` command.
 - **puro-cacau-atelier** — 🚧 In progress
   Static website for Puro Cacau Ateliê, deployed on Cloudflare Workers, focused on mobile visitors converting to WhatsApp.
 
