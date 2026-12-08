@@ -1,6 +1,6 @@
 ## Hi, I'm Gabriel Grasel 👋
 
-Software developer focused on **Rust** and **TypeScript**. I develop coding-agent tooling for Verboo. I love games. :)
+Software developer focused on **Rust** and **TypeScript**. I love games. :)
 
 ### 📊 GitHub Stats
 
@@ -26,10 +26,6 @@ Software developer focused on **Rust** and **TypeScript**. I develop coding-agen
 </div>
 
 ### 💼 Experience
-
-- **Coding-agent tooling development — Verboo** (2026 — Present)
-  - Developing the desktop client for Verboo Code: a Tauri v2 app (Rust backend + system WebView) wrapping the CLI workflow with project navigation, chat history, model/skill selection and permission controls, shipping for macOS, Windows and Linux.
-  - Maintaining portable agent skills and integrations for coding-agent harnesses.
 
 ### 🚧 Projects
 
